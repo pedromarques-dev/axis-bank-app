@@ -1,0 +1,17 @@
+export const axisColors = {
+    primary: "#0F2A44",
+    primaryDark: "#0B1F33",
+    primaryLight: "#1C3F63",
+    background: "#F6F8FA",
+    surface: "#FFFFFF",
+    graphite: "#0E1621",
+    graphiteBorder: "#1F2A37",
+    success: "#2ED8A7",
+    successDark: "#1FAF86",
+    danger: "#E5484D",
+    warning: "#F5A524",
+    textPrimary: "#1C1C1E",
+    textSecondary: "#6B7280",
+    textOnDark: "#E5E7EB",
+    textMutedOnDark: "#9CA3AF",
+};
